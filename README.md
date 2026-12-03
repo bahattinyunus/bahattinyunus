@@ -2,7 +2,6 @@
 
 
 
-
 <br>
   <a href="https://www.youtube.com/watch?v=kfEnygJcfxM" target="_blank" rel="noopener noreferrer">
     <img src="https://img.youtube.com/kfEnygJcfxM/maxresdefault.jpg" width="100%" alt="Kerim Sezer - Enver Paşa Anısına (Murat Karal Bestesi)" />

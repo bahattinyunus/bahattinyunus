@@ -1,11 +1,11 @@
 <a id="top"></a>
 
-https://m.youtube.com/watch?si=bOQ3hzuXf274yv0M&v=-Bzqd9vUh2Q&feature=youtu.be
+
 
 
 <br>
   <a href="https://www.youtube.com/watch?v=kfEnygJcfxM" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.youtube.com/-Bzqd9vUh2Q/maxresdefault.jpg" width="100%" alt="Kerim Sezer - Enver Paşa Anısına (Murat Karal Bestesi)" />
+    <img src="https://img.youtube.com/kfEnygJcfxM/maxresdefault.jpg" width="100%" alt="Kerim Sezer - Enver Paşa Anısına (Murat Karal Bestesi)" />
   </a>
   <br><br>
 <div align="center">

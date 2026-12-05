@@ -33,7 +33,7 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_threshold: 0%
 
-      - name: Generate insights & achievements panel
+      - name: Generate insights & isometric calendar panel
         uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -47,9 +47,5 @@ jobs:
           config_timezone: Europe/Istanbul
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_achievements: yes
-          plugin_achievements_threshold: C
-          plugin_achievements_limit: 8
-          plugin_habits: yes
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
+          plugin_followup: yes
+          plugin_followup_sections: repositories, user

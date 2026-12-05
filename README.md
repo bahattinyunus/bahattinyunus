@@ -1,18 +1,12 @@
 <a id="top"></a>
 
-
-
 <br>
- 
-<a href="https://www.youtube.com/watch?v=kfEnygJcfxM" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/top-video-banner.png" width="100%" alt="Video Banner" />
-</a>
 
-
-  <br><br>
 <div align="center">
 
-  <img src="./assets/hero-banner.png" width="100%" alt="Bahattin Yunus Çetin — Systems Architect & Deep-Tech Researcher" />
+  <a href="https://www.youtube.com/watch?v=kfEnygJcfxM" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/top-video-banner.png" width="100%" alt="Video Banner" />
+  </a>
 
   <br><br>
 

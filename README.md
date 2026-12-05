@@ -5,7 +5,7 @@
 <br>
  
 <a href="https://www.youtube.com/watch?v=kfEnygJcfxM" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/nihal-atsiz-banner.jpg" width="100%" alt="Hüseyin Nihal Atsız" />
+  <img src="./assets/top-video-banner.jpg" width="100%" alt="Video Banner" />
 </a>
 
 

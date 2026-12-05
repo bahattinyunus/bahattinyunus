@@ -19,14 +19,50 @@
     <a href="mailto:bahattinyunusct1@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></a>
   </p>
 
+  <br>
+
+  <img width="100%" src="./assets/svg/mission-telemetry.svg" alt="Mission Telemetry HUD" />
+
 </div>
 
----
+<br>
+
+<div align="center">
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+</div>
+
+## ⚡ Core Engineering Domains
+
+<div align="center">
+  <img width="100%" src="./assets/svg/engineering-domains.svg" alt="Core Engineering Domains" />
+</div>
+
+<br>
+
+<div align="center">
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+</div>
 
 ## 📊 Engineering Metrics & Activity
 
 <div align="center">
   <img width="100%" src="./github-metrics.svg" alt="GitHub Metrics" />
+</div>
+
+<br>
+
+<div align="center">
+  <img width="100%" src="./github-metrics-insights.svg" alt="GitHub Insights, Isometric Calendar & Achievements" />
+</div>
+
+<br>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bahattinyunus/bahattinyunus/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bahattinyunus/bahattinyunus/output/github-contribution-grid-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/bahattinyunus/bahattinyunus/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+  </picture>
 </div>
 
 <br>
@@ -402,7 +438,11 @@
 
 </details>
 
----
+<br>
+
+<div align="center">
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+</div>
 
 <div align="center">
   <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2Fbahattinyunus%2Fbahattinyunus.json&amp;label=PROFILE%20VIEWS&amp;color=38BDF8&amp;style=flat-square" alt="Profile Views" />

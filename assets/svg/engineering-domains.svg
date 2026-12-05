@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="316" viewBox="0 0 900 316" role="img" aria-label="Core Engineering Domains &amp; Tech Stack">
+  <defs>
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050B16" />
+      <stop offset="100%" stop-color="#0B1526" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1C32" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#091221" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="barTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <linearGradient id="barIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#FBBF24" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .hdr { font-size: 11px; font-weight: 700; fill: #38BDF8; letter-spacing: 2px; }
+      .card-title { font-size: 14.5px; font-weight: 700; fill: #F8FAFC; }
+      .card-tag { font-size: 9.5px; font-weight: 700; letter-spacing: 1px; }
+      .card-desc { font-size: 11.5px; fill: #94A3B8; }
+      .chip-txt { font-size: 10px; font-weight: 600; fill: #CBD5E1; }
+      @keyframes shimmer {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 1; }
+      }
+      .glow-bar { animation: shimmer 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="898" height="314" rx="16" fill="url(#bgMain)" stroke="#1E3A5F" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="24" y="29" class="mono hdr">⚡ CORE ENGINEERING ARCHITECTURE &amp; RESEARCH DOMAINS</text>
+  <line x1="24" y1="42" x2="876" y2="42" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Card 1: Autonomous Robotics & UAV -->
+  <g transform="translate(24, 56)">
+    <rect x="0" y="0" width="416" height="114" rx="12" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2" />
+    <text x="18" y="26" class="sans card-title">Autonomous Robotics &amp; UAV Avionics</text>
+    <rect x="330" y="12" width="70" height="18" rx="4" fill="#0C243D" stroke="#38BDF8" stroke-width="0.8" />
+    <text x="365" y="24" text-anchor="middle" class="mono card-tag" fill="#38BDF8">AUTONOMY</text>
+    <text x="18" y="48" class="sans card-desc">GPS-denied navigation, SLAM, flight control &amp; real-time embedded systems</text>
+
+    <!-- Progress bar -->
+    <rect x="18" y="62" width="380" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="18" y="62" width="356" height="5" rx="2.5" fill="url(#barCyan)" class="glow-bar" />
+
+    <!-- Tech chips -->
+    <rect x="18" y="78" width="54" height="22" rx="5" fill="#0F2942" />
+    <text x="45" y="93" text-anchor="middle" class="mono chip-txt">ROS 2</text>
+    <rect x="78" y="78" width="46" height="22" rx="5" fill="#0F2942" />
+    <text x="101" y="93" text-anchor="middle" class="mono chip-txt">C++</text>
+    <rect x="130" y="78" width="48" height="22" rx="5" fill="#0F2942" />
+    <text x="154" y="93" text-anchor="middle" class="mono chip-txt">PX4</text>
+    <rect x="184" y="78" width="84" height="22" rx="5" fill="#0F2942" />
+    <text x="226" y="93" text-anchor="middle" class="mono chip-txt">STM32/ESP</text>
+    <rect x="274" y="78" width="74" height="22" rx="5" fill="#0F2942" />
+    <text x="311" y="93" text-anchor="middle" class="mono chip-txt">Gazebo</text>
+  </g>
+
+  <!-- Card 2: Edge AI & Foundation Models -->
+  <g transform="translate(460, 56)">
+    <rect x="0" y="0" width="416" height="114" rx="12" fill="url(#cardBg)" stroke="#164E63" stroke-width="1.2" />
+    <text x="18" y="26" class="sans card-title">Edge AI &amp; Foundation Models</text>
+    <rect x="330" y="12" width="70" height="18" rx="4" fill="#0B2E33" stroke="#2DD4BF" stroke-width="0.8" />
+    <text x="365" y="24" text-anchor="middle" class="mono card-tag" fill="#2DD4BF">AI / ML</text>
+    <text x="18" y="48" class="sans card-desc">Low-latency inference, computer vision, multi-agent &amp; swarm intelligence</text>
+
+    <rect x="18" y="62" width="380" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="18" y="62" width="364" height="5" rx="2.5" fill="url(#barTeal)" class="glow-bar" />
+
+    <rect x="18" y="78" width="66" height="22" rx="5" fill="#0D2F36" />
+    <text x="51" y="93" text-anchor="middle" class="mono chip-txt">Python</text>
+    <rect x="90" y="78" width="72" height="22" rx="5" fill="#0D2F36" />
+    <text x="126" y="93" text-anchor="middle" class="mono chip-txt">PyTorch</text>
+    <rect x="168" y="78" width="64" height="22" rx="5" fill="#0D2F36" />
+    <text x="200" y="93" text-anchor="middle" class="mono chip-txt">OpenCV</text>
+    <rect x="238" y="78" width="58" height="22" rx="5" fill="#0D2F36" />
+    <text x="267" y="93" text-anchor="middle" class="mono chip-txt">ONNX</text>
+    <rect x="302" y="78" width="76" height="22" rx="5" fill="#0D2F36" />
+    <text x="340" y="93" text-anchor="middle" class="mono chip-txt">TensorRT</text>
+  </g>
+
+  <!-- Card 3: Cybersecurity & Defense -->
+  <g transform="translate(24, 184)">
+    <rect x="0" y="0" width="416" height="114" rx="12" fill="url(#cardBg)" stroke="#312E81" stroke-width="1.2" />
+    <text x="18" y="26" class="sans card-title">Cybersecurity &amp; Resilient Systems</text>
+    <rect x="330" y="12" width="70" height="18" rx="4" fill="#1E1B4B" stroke="#818CF8" stroke-width="0.8" />
+    <text x="365" y="24" text-anchor="middle" class="mono card-tag" fill="#818CF8">SEC / CTF</text>
+    <text x="18" y="48" class="sans card-desc">White-hat pentesting, SOC operations, network defense &amp; cryptography</text>
+
+    <rect x="18" y="62" width="380" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="18" y="62" width="332" height="5" rx="2.5" fill="url(#barIndigo)" class="glow-bar" />
+
+    <rect x="18" y="78" width="58" height="22" rx="5" fill="#1E1F4B" />
+    <text x="47" y="93" text-anchor="middle" class="mono chip-txt">Linux</text>
+    <rect x="82" y="78" width="68" height="22" rx="5" fill="#1E1F4B" />
+    <text x="116" y="93" text-anchor="middle" class="mono chip-txt">Pentest</text>
+    <rect x="156" y="78" width="78" height="22" rx="5" fill="#1E1F4B" />
+    <text x="195" y="93" text-anchor="middle" class="mono chip-txt">SOC / BGD</text>
+    <rect x="240" y="78" width="66" height="22" rx="5" fill="#1E1F4B" />
+    <text x="273" y="93" text-anchor="middle" class="mono chip-txt">Docker</text>
+    <rect x="312" y="78" width="64" height="22" rx="5" fill="#1E1F4B" />
+    <text x="344" y="93" text-anchor="middle" class="mono chip-txt">NetSec</text>
+  </g>
+
+  <!-- Card 4: Aerospace & Systems Architecture -->
+  <g transform="translate(460, 184)">
+    <rect x="0" y="0" width="416" height="114" rx="12" fill="url(#cardBg)" stroke="#78350F" stroke-width="1.2" />
+    <text x="18" y="26" class="sans card-title">Aerospace, Propulsion &amp; Systems</text>
+    <rect x="320" y="12" width="80" height="18" rx="4" fill="#2A1A0B" stroke="#FBBF24" stroke-width="0.8" />
+    <text x="360" y="24" text-anchor="middle" class="mono card-tag" fill="#FBBF24">AEROSPACE</text>
+    <text x="18" y="48" class="sans card-desc">Aviation propulsion (TEI), telemetry pipelines &amp; full-stack engineering</text>
+
+    <rect x="18" y="62" width="380" height="5" rx="2.5" fill="#1E293B" />
+    <rect x="18" y="62" width="342" height="5" rx="2.5" fill="url(#barAmber)" class="glow-bar" />
+
+    <rect x="18" y="78" width="88" height="22" rx="5" fill="#2A1D0D" />
+    <text x="62" y="93" text-anchor="middle" class="mono chip-txt">TypeScript</text>
+    <rect x="112" y="78" width="54" height="22" rx="5" fill="#2A1D0D" />
+    <text x="139" y="93" text-anchor="middle" class="mono chip-txt">Rust</text>
+    <rect x="172" y="78" width="82" height="22" rx="5" fill="#2A1D0D" />
+    <text x="213" y="93" text-anchor="middle" class="mono chip-txt">Telemetry</text>
+    <rect x="260" y="78" width="60" height="22" rx="5" fill="#2A1D0D" />
+    <text x="290" y="93" text-anchor="middle" class="mono chip-txt">MATLAB</text>
+    <rect x="326" y="78" width="56" height="22" rx="5" fill="#2A1D0D" />
+    <text x="354" y="93" text-anchor="middle" class="mono chip-txt">CI/CD</text>
+  </g>
+</svg>

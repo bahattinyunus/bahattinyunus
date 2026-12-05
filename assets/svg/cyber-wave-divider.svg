@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" role="img" aria-label="Telemetry Divider">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="1" />
+      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#818CF8" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.6" />
+      <stop offset="70%" stop-color="#2DD4BF" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      @keyframes flowDash {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -120; }
+      }
+      @keyframes pulseCenter {
+        0%, 100% { r: 3.5; opacity: 1; }
+        50% { r: 5.5; opacity: 0.45; }
+      }
+      .flow {
+        stroke-dasharray: 12 8;
+        animation: flowDash 4s linear infinite;
+      }
+      .node-pulse {
+        animation: pulseCenter 2.4s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Base subtle axis -->
+  <line x1="20" y1="22" x2="880" y2="22" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Secondary sine wave -->
+  <path d="M 20 22 Q 127.5 6, 235 22 T 450 22 T 665 22 T 880 22" fill="none" stroke="url(#waveGrad2)" stroke-width="1.5" />
+
+  <!-- Primary animated dashed telemetry wave -->
+  <path d="M 20 22 Q 127.5 38, 235 22 T 450 22 T 665 22 T 880 22" fill="none" stroke="url(#waveGrad1)" stroke-width="2" class="flow" />
+
+  <!-- Center telemetry nodes -->
+  <circle cx="235" cy="22" r="2.5" fill="#38BDF8" opacity="0.8" />
+  <circle cx="450" cy="22" r="4" fill="#2DD4BF" class="node-pulse" />
+  <circle cx="665" cy="22" r="2.5" fill="#818CF8" opacity="0.8" />
+</svg>

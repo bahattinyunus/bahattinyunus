@@ -24,8 +24,32 @@ jobs:
           filename: github-metrics.svg
           template: classic
           base: header, activity, community, repositories, metadata
-          repositories: 500
+          repositories: 100
+          repositories_batch: 50
+          repositories_affiliations: owner
           config_timezone: Europe/Istanbul
           plugin_languages: yes
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
+          plugin_languages_threshold: 0%
+
+      - name: Generate insights & achievements panel
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: bahattinyunus
+          filename: github-metrics-insights.svg
+          template: classic
+          base: ""
+          repositories: 100
+          repositories_batch: 50
+          repositories_affiliations: owner
+          config_timezone: Europe/Istanbul
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_achievements: yes
+          plugin_achievements_threshold: C
+          plugin_achievements_limit: 8
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes

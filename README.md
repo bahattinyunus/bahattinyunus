@@ -461,3 +461,6 @@
   <small>© 2026 Bahattin Yunus Çetin — Built with Precision & Intent • <a href="#top">⬆ Back to Top</a></small>
 </div>
 
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

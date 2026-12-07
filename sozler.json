@@ -53,7 +53,7 @@
     },
     {
         "text": "Taktik olmayan strateji, zafere giden en yavaş yoldur. - Sun Tzu",
-        "used": false
+        "used": true
     },
     {
         "text": "Engelin kendisi, yolun kendisi olur. - Marcus Aurelius",
@@ -213,7 +213,7 @@
     },
     {
         "text": "Matematik esasen sabır işidir. Belleyerek değil keşfederek anlamak gerekir. - Cahit Arf",
-        "used": false
+        "used": true
     },
     {
         "text": "İnsanı yaşat ki devlet yaşasın. - Şeyh Edebali",
@@ -265,7 +265,7 @@
     },
     {
         "text": "İlim, gerçeğin peşinde nefes tüketmektir. - Aziz Sancar",
-        "used": false
+        "used": true
     },
     {
         "text": "Çok çalışmak, dehanın yarısıdır. - Aziz Sancar",
@@ -305,7 +305,7 @@
     },
     {
         "text": "Hayal gücü, bilgiden daha önemlidir. - Albert Einstein",
-        "used": false
+        "used": true
     },
     {
         "text": "Zorlukların ortasında fırsatlar yatar. - Albert Einstein",
@@ -361,7 +361,7 @@
     },
     {
         "text": "Kader, gayrete aşıktır. - Yunus Emre",
-        "used": false
+        "used": true
     },
     {
         "text": "En iyi yönetim, insanın kendi kendini yönetmesidir. - Aristoteles",

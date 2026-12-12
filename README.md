@@ -1159,27 +1159,12 @@ This map was generated from **589 readable repository READMEs** across **594 rep
   <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
 </div>
 
-<div align="center">
-  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2Fbahattinyunus%2Fbahattinyunus.json&amp;label=PROFILE%20VIEWS&amp;color=38BDF8&amp;style=flat-square" alt="Profile Views" />
-  <br><br>
-  <i>"Architecture is about the important stuff. Whatever that is." — Ralph Johnson</i>
-  <br><br>
-  <b>Bahattin Yunus ÇETİN</b><br>
-  <i>Systems Architect & Deep-Tech Researcher • Autonomous Robotics, Edge AI & Aerospace</i><br>
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&pause=2500&color=38BDF8&center=true&vCenter=true&width=560&height=30&lines=Autonomous+Systems+%26+Real-Time+Robotics+Architecture;Edge+AI%2C+Foundation+Models+%26+Aerospace+Avionics;Engineering+Resilient+Software+from+Silicon+to+Orbit;Ankara%2C+T%C3%BCrkiye+%E2%80%A2+METU+(ODT%C3%9C)+%26+Hacettepe" alt="Focus Areas" />
-  <br><br>
-  <a href="https://www.youtube.com/watch?v=8C17pmCLX1M&list=RD8C17pmCLX1M&start_radio=1" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.youtube.com/vi/8C17pmCLX1M/maxresdefault.jpg" width="100%" alt="Kerim Sezer - Enver Paşa Anısına (Murat Karal Bestesi)" />
-  </a>
-  <br><br>
-  <small>© 2026 Bahattin Yunus Çetin — Built with Precision & Intent • <a href="#top">⬆ Back to Top</a></small>
-</div>
+---
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 

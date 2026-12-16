@@ -19,22 +19,6 @@
     <a href="mailto:bahattinyunusct1@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></a>
   </p>
 
-  <br>
-
-  <img width="100%" src="./assets/svg/mission-telemetry.svg" alt="Mission Telemetry HUD" />
-
-</div>
-
-<br>
-
-<div align="center">
-  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
-</div>
-
-## ⚡ Core Engineering Domains
-
-<div align="center">
-  <img width="100%" src="./assets/svg/engineering-domains.svg" alt="Core Engineering Domains" />
 </div>
 
 <br>
@@ -55,49 +39,6 @@
 </div>
 
 > **Designed for discovery.** Start with a launch point, choose a lane, then open the repository README for architecture, scope and implementation details. The catalog below uses the latest GitHub names after the repository rename pass.
-
-## ⚡ Launch points
-
-<table><tr>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/bahattinyunus/bahattinyunus-ai-systems">Control tower</a></h3>
-<p>Profil, sistem mimarisi ve mühendislik portföyü.</p>
-<a href="https://github.com/bahattinyunus/bahattinyunus-ai-systems">Open repository →</a>
-</td>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/bahattinyunus/arat-agi-research">AGI research</a></h3>
-<p>Akıl yürütme, biliş ve uzun vadeli zekâ araştırmaları.</p>
-<a href="https://github.com/bahattinyunus/arat-agi-research">Open repository →</a>
-</td>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os">Knowledge OS</a></h3>
-<p>Öğrenme, üretme ve ürünleştirme için kişisel işletim sistemi.</p>
-<a href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os">Open repository →</a>
-</td>
-</tr><tr>
-<td width="33%" valign="top">
-<h3><a href="https://github.com/bahattinyunus/post-ai-project-engineering">Post-AI engineering</a></h3>
-<p>Kod üretiminden sistem orkestrasyonuna mühendislik yaklaşımı.</p>
-<a href="https://github.com/bahattinyunus/post-ai-project-engineering">Open repository →</a>
-</td>
-</tr></table>
-
-## 🗺️ Choose a discovery lane
-
-| Lane | Scope | Repositories |
-| :--- | :--- | :---: |
-| [🧠 AI, data & intelligent applications](#ai-data-intelligent-applications) | Yapay zekâ, veri, LLM, NLP ve akıllı ürünler. | **91** |
-| [🚀 Aerospace, UAV & space systems](#aerospace-uav-space-systems) | Uçuş, uydu, roket, havacılık ve uzay görevleri. | **47** |
-| [🌱 Agriculture, climate & sustainability](#agriculture-climate-sustainability) | Tarım, enerji, iklim ve sürdürülebilirlik. | **9** |
-| [📚 Culture, history & media](#culture-history-media) | Kültür, tarih, dil, arşiv ve medya. | **53** |
-| [🛡️ Cybersecurity, privacy & electronic warfare](#cybersecurity-privacy-electronic-warfare) | Siber güvenlik, mahremiyet, tehdit ve spektrum. | **35** |
-| [🎓 Education, curricula & learning paths](#education-curricula-learning-paths) | Müfredatlar, rehberler ve uygulamalı öğrenme. | **50** |
-| [🧪 Experiments, utilities & project archives](#experiments-utilities-project-archives) | Deneyler, prototipler ve kişisel proje arşivleri. | **68** |
-| [📈 Finance, business & product systems](#finance-business-product-systems) | Fintech, iş sistemleri, satış ve girişimcilik. | **9** |
-| [🧩 Open-source foundations & upstream projects](#open-source-foundations-upstream-projects) | Açık kaynak temelleri ve upstream projeler. | **18** |
-| [🤖 Robotics & autonomous systems](#robotics-autonomous-systems) | Algı, karar, hareket ve kontrol sistemleri. | **104** |
-| [🔬 Science, mathematics & research](#science-mathematics-research) | Bilim, matematik, sağlık ve araştırma altyapıları. | **38** |
-| [⚙️ Software engineering & developer tools](#software-engineering-developer-tools) | Mimari, API, otomasyon ve geliştirici araçları. | **100** |
 
 <details open>
 <summary><strong>How to navigate</strong></summary>

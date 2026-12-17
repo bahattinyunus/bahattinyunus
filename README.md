@@ -20,7 +20,7 @@
   </p>
 
   <p>
-    [![bahattinyunus on GitRanks: profile](https://gitranks.com/badge/user/bahattinyunus/profile-card.svg)](https://gitranks.com/profile/bahattinyunus)
+    <a href="https://gitranks.com/profile/bahattinyunus"><img src="https://gitranks.com/badge/user/bahattinyunus/profile-card.svg" alt="bahattinyunus on GitRanks: profile" /></a>
   </p>
 
 </div>

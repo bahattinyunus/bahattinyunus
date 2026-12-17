@@ -19,6 +19,10 @@
     <a href="mailto:bahattinyunusct1@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact" /></a>
   </p>
 
+  <p>
+    [![bahattinyunus on GitRanks: profile](https://gitranks.com/badge/user/bahattinyunus/profile-card.svg)](https://gitranks.com/profile/bahattinyunus)
+  </p>
+
 </div>
 
 <br>

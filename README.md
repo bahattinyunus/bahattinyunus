@@ -28,8 +28,19 @@
 <br>
 
 <div align="center">
-  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+  <img width="100%" src="./assets/divider.png" alt="Divider" />
 </div>
+
+<!-- START_QUOTE -->
+## ⚖️ Architectural Logic & Visionary Principles
+
+> *“Ya ben İstanbul'u alırım, ya İstanbul beni. - Fatih Sultan Mehmet”*
+
+- **Operational Integrity**: Göklerdeki nizamı görmeyen, yerdeki kaosu yönetemez. - Ali Kuşçu
+- **Architectural Vision**: Coğrafya kaderdir. - İbn Haldun
+- **Logic & Reason**: İlim bir noktaydı, onu cahiller çoğalttı. - Hz. Ali
+- **Strategic Doctrine**: Ya olduğun gibi görün, ya göründüğün gibi ol. - Mevlâna
+<!-- END_QUOTE -->
 
 <!-- REPOSITORY-MAP:START -->
 <div align="center">
@@ -1017,7 +1028,7 @@ Every repository remains visible below, but the default view stays calm: each sp
 <!-- REPOSITORY-MAP:END -->
 
 <div align="center">
-  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+  <img width="100%" src="./assets/divider.png" alt="Divider" />
 </div>
 
 ## 📊 Engineering Metrics & Activity
@@ -1418,7 +1429,7 @@ Every repository remains visible below, but the default view stays calm: each sp
 <br>
 
 <div align="center">
-  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+  <img width="100%" src="./assets/divider.png" alt="Divider" />
 </div>
 
 ---

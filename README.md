@@ -1,18 +1,23 @@
 <a id="top"></a>
 
-<br>
-
 <div align="center">
 
   <a href="https://www.youtube.com/watch?v=kfEnygJcfxM" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/top-video-banner.png" width="100%" alt="Video Banner" />
+    <img src="./assets/top-video-banner.png" width="100%" alt="Bahattin Yunus Çetin — Systems Architect & Deep-Tech Researcher" />
   </a>
 
-  <br><br>
+  <h1>Bahattin Yunus ÇETİN</h1>
+
+  <p>
+    <strong>Systems Architect · AI Researcher · Edge-AI &amp; Autonomous Systems</strong><br>
+    <sub>Founder @ <a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a> · MERL · Budak · Anka Silicon Dynamics</sub><br>
+    <sub>Engineering high-reliability software from bare-metal silicon and real-time autonomy to orbital flight systems.</sub>
+  </p>
 
   <p>
     <a href="https://www.linkedin.com/in/bahattinyunus/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://github.com/bahattinyunus"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://github.com/ARAT-DYNAMICS"><img src="https://img.shields.io/badge/Arat_Dynamics-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Arat Dynamics" /></a>
     <a href="https://bahattinyunus.github.io/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://medium.com/@archyunus"><img src="https://img.shields.io/badge/Medium-200%2B_Articles-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium — 200+ Articles" /></a>
     <a href="./BIOGRAPHY.md"><img src="https://img.shields.io/badge/Biography-10B981?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Biography" /></a>
@@ -20,15 +25,130 @@
   </p>
 
   <p>
-    <a href="https://gitranks.com/profile/bahattinyunus"><img src="https://gitranks.com/badge/user/bahattinyunus/profile-card.svg" alt="bahattinyunus on GitRanks: profile" /></a>
+    <sub>
+      <a href="#about">About</a> &nbsp;·&nbsp;
+      <a href="#ventures-labs">Ventures &amp; Labs</a> &nbsp;·&nbsp;
+      <a href="#architecture-specs">Architecture Specs</a> &nbsp;·&nbsp;
+      <a href="#core-domains">Core Domains</a> &nbsp;·&nbsp;
+      <a href="#the-repository-atlas">Repository Atlas</a> &nbsp;·&nbsp;
+      <a href="#metrics">Metrics</a> &nbsp;·&nbsp;
+      <a href="#credentials">Credentials</a>
+    </sub>
   </p>
 
+  <br>
+
+  <img src="./assets/svg/mission-telemetry.svg" width="100%" alt="Mission Telemetry HUD — 622 Repositories, 300+ Credentials, 200+ Articles, UAV-1 Pilot" />
+
+  <br><br>
+
+  <a href="https://gitranks.com/profile/bahattinyunus">
+    <img src="https://gitranks.com/badge/user/bahattinyunus/profile-card.svg" alt="bahattinyunus on GitRanks: profile" />
+  </a>
+
+</div>
+
+<div align="center">
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+</div>
+
+<a id="about"></a>
+
+## 🧠 About & Focus
+
+Based in **Ankara, Türkiye**, I design and research resilient, mission-critical systems at the intersection of **autonomous robotics, edge artificial intelligence, aerospace software, and cybersecurity**.
+
+| Dimension | Highlights |
+| :--- | :--- |
+| **Academic Track** | **ODTÜ / METU** (CEIT, 2026–2028) &amp; **Hacettepe University** (2026–2028) · **KTÜ** Software Engineering Alum (2024–2026) |
+| **Research Focus** | Post-AI system orchestration, GPS-denied autonomous navigation, SLM/LLM optimization (pruning, quantization, distillation), and orbital/CubeSat avionics |
+| **Operational Edge** | **SHGM UAV-1 Licensed Pilot** · **TEI Aviation Engines School** Alum (6th Term) · **Türkiye Siber Vatan 2026** CTF Laureate |
+| **Background** | Former **Ministry of Justice** civil servant (2022–2023) — bringing high-pressure crisis discipline to software and systems engineering · [Read full biography →](./BIOGRAPHY.md) |
+
+<a id="ventures-labs"></a>
+
+## 🚀 Ventures & Research Labs
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ARAT-DYNAMICS">🛰️ Arat Dynamics</a></h3>
+      <p>Flagship engineering and autonomous systems organization uniting robotics, aerospace concepts, and sovereign deep-tech R&amp;D.</p>
+      <a href="https://github.com/ARAT-DYNAMICS">Explore organization →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="./BIOGRAPHY.md">🔬 Meta-Engineering Research Lab (MERL)</a></h3>
+      <p>Independent research lab exploring autonomous code evolution, self-healing architectures, and post-AI software orchestration.</p>
+      <a href="./BIOGRAPHY.md">Read doctrine →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="./BIOGRAPHY.md">⚡ Budak | Edge-AI Optimization</a></h3>
+      <p>Bringing foundation-model capability to constrained edge hardware via pruning, quantization, and knowledge distillation for offline, low-latency inference.</p>
+      <a href="./BIOGRAPHY.md">Read overview →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="./BIOGRAPHY.md">🦅 Anka Silicon Dynamics</a></h3>
+      <p>Designing silicon-ready Small Language Models (SLMs), Turkish-aware tokenization, and high-throughput inference pipelines for emerging NPU/FPGA targets.</p>
+      <a href="./BIOGRAPHY.md">Read overview →</a>
+    </td>
+  </tr>
+</table>
+
+<a id="architecture-specs"></a>
+
+## 📐 Flagship Architecture Specifications
+
+Reference system specifications maintained directly in this repository:
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="./KIZILELMA_H_SPEC.md">🔱 KIZILELMA-H</a></h4>
+      <p>Trans-Media Autonomous Amphibious UCAV — concept architecture, multi-domain autonomy, and avionics blueprint.</p>
+      <a href="./KIZILELMA_H_SPEC.md">Open specification →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="./SUNGUR_OMNI_SPEC.md">🌐 SUNGUR-OMNI</a></h4>
+      <p>Trans-Domain Autonomous Strike &amp; Reconnaissance Platform — unified autonomous sovereignty across four physical domains.</p>
+      <a href="./SUNGUR_OMNI_SPEC.md">Open specification →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="./NOMADIC_LAB_SPEC.md">🚐 NMD-AI // Nomadic Edge Lab</a></h4>
+      <p>Zero-cloud mobile field lab and steppe rover operations architecture for autonomous deep-tech deployment.</p>
+      <a href="./NOMADIC_LAB_SPEC.md">Open specification →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="./ORBITAL_COMMAND_SPEC.md">🛰️ Orbital &amp; Neural Command</a></h4>
+      <p>Sovereign cognitive and space architecture bridging silicon-level edge intelligence with orbital flight systems.</p>
+      <a href="./ORBITAL_COMMAND_SPEC.md">Open specification →</a>
+    </td>
+  </tr>
+</table>
+
+<a id="core-domains"></a>
+
+## ⚙️ Core Engineering Domains & Stack
+
+<div align="center">
+  <img width="100%" src="./assets/svg/engineering-domains.svg" alt="Core Engineering Architecture & Research Domains" />
 </div>
 
 <br>
 
+| Layer | Technologies &amp; Tooling |
+| :--- | :--- |
+| **Languages** | `Python` · `C++` · `C` · `Rust` · `TypeScript` · `JavaScript` · `Go` · `SQL` · `Bash` |
+| **Autonomy &amp; Robotics** | `ROS 2` · `PX4` · `Nav2` · `Gazebo` · `EKF SLAM` · `MPC` · `STM32` · `ESP32` · `Arduino` · `Raspberry Pi` |
+| **AI / ML &amp; Edge** | `PyTorch` · `OpenCV` · `ONNX` · `TensorRT` · `QLoRA` · `vLLM` · `RAG` · `Multi-Agent Systems` |
+| **Aerospace &amp; Simulation** | `NASA-cFS` · `CubeSat` · `DSP` · `RF / SDR` · `MATLAB` · `Telemetry Pipelines` |
+| **Security &amp; Infrastructure** | `Linux` · `Docker` · `CI/CD` · `Pentesting` · `SOC / SIEM` · `Cryptography` · `Git / GitHub Actions` |
+
 <div align="center">
-  <img width="100%" src="./assets/divider.png" alt="Divider" />
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
 </div>
 
 <!-- START_QUOTE -->
@@ -42,10 +162,16 @@
 - **Strategic Doctrine**: Ya olduğun gibi görün, ya göründüğün gibi ol. - Mevlâna
 <!-- END_QUOTE -->
 
+<div align="center">
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+</div>
+
+<a id="the-repository-atlas"></a>
+
 <!-- REPOSITORY-MAP:START -->
 <div align="center">
 
-# 🧭 The repository atlas
+## 🧭 The repository atlas
 
 *A living map of systems, intelligence, research and ideas — built to be explored.*
 
@@ -66,12 +192,12 @@
 
 ## ⚡ Launch deck
 
-<table><tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/bahattinyunus/bahattinyunus">Profile control tower</a></h3><p>The public front door: systems thinking, engineering identity and the full atlas.</p><a href="https://github.com/bahattinyunus/bahattinyunus">Open →</a></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/bahattinyunus/arat-agi-research">AGI research</a></h3><p>Reasoning, cognition and long-horizon intelligence experiments.</p><a href="https://github.com/bahattinyunus/arat-agi-research">Open →</a></td>
+<table width="100%"><tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/bahattinyunus/bahattinyunus">Profile control tower</a></h3><p>The public front door: systems thinking, engineering identity and the full atlas.</p><a href="https://github.com/bahattinyunus/bahattinyunus">Open →</a></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/bahattinyunus/arat-agi-research">AGI research</a></h3><p>Reasoning, cognition and long-horizon intelligence experiments.</p><a href="https://github.com/bahattinyunus/arat-agi-research">Open →</a></td>
 </tr><tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os">Knowledge OS</a></h3><p>A personal operating system for learning, building and shipping.</p><a href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os">Open →</a></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/bahattinyunus/post-ai-project-engineering">Post-AI engineering</a></h3><p>From generated code to deliberate system orchestration.</p><a href="https://github.com/bahattinyunus/post-ai-project-engineering">Open →</a></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os">Knowledge OS</a></h3><p>A personal operating system for learning, building and shipping.</p><a href="https://github.com/bahattinyunus/solopreneur-ai-knowledge-os">Open →</a></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/bahattinyunus/post-ai-project-engineering">Post-AI engineering</a></h3><p>From generated code to deliberate system orchestration.</p><a href="https://github.com/bahattinyunus/post-ai-project-engineering">Open →</a></td>
 </tr></table>
 
 ## 🧩 Specialist directory
@@ -1028,8 +1154,10 @@ Every repository remains visible below, but the default view stays calm: each sp
 <!-- REPOSITORY-MAP:END -->
 
 <div align="center">
-  <img width="100%" src="./assets/divider.png" alt="Divider" />
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
 </div>
+
+<a id="metrics"></a>
 
 ## 📊 Engineering Metrics & Activity
 
@@ -1072,10 +1200,14 @@ Every repository remains visible below, but the default view stays calm: each sp
 <br>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bahattinyunus&background=001f3f&ring=00d4ff&fire=ff4500&currStreakNum=00d4ff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=ffffff&dates=ffffff&hide_border=true" width="100%" alt="Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bahattinyunus&background=001f3f&ring=00d4ff&fire=ff4500&currStreakNum=00d4ff&sideNums=ffffff&currStreakLabel=00d4ff&sideLabels=ffffff&dates=ffffff&hide_border=true" width="560" alt="Streak Stats" />
 </div>
 
----
+<div align="center">
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
+</div>
+
+<a id="credentials"></a>
 
 ## 🎓 Education, Programs & Credentials
 
@@ -1115,7 +1247,7 @@ Every repository remains visible below, but the default view stays calm: each sp
 <br>
 
 <details>
-<summary><b>📜 Lisanslar ve Sertifikalar (300+ Tam Arşiv)</b></summary>
+<summary><b>📜 Lisanslar ve Sertifikalar (303 Verified — Full Archive)</b></summary>
 <br>
 
 | Date | Certification Name | Institution | Credential ID |
@@ -1429,15 +1561,13 @@ Every repository remains visible below, but the default view stays calm: each sp
 <br>
 
 <div align="center">
-  <img width="100%" src="./assets/divider.png" alt="Divider" />
+  <img width="100%" src="./assets/svg/cyber-wave-divider.svg" alt="Divider" />
 </div>
-
----
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-<img src="./assets/arat-dynamics-footer.svg" width="100%" alt="bahattinyunus — Arat Dynamics" />
-<br/>
-<sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · <a href="#readme">↑ Başa Dön</a></sub>
+  <img src="./assets/arat-dynamics-footer.svg" width="100%" alt="bahattinyunus — Arat Dynamics" />
+  <br/>
+  <sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · <a href="#top">↑ Back to Top</a></sub>
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->

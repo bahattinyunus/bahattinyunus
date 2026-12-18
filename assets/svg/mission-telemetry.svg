@@ -61,7 +61,7 @@
     <!-- Tile 1 -->
     <g transform="translate(24, 52)">
       <text x="0" y="10" class="mono hud-label">OPEN SOURCE</text>
-      <text x="0" y="40" class="sans hud-val" fill="#38BDF8">590+</text>
+      <text x="0" y="40" class="sans hud-val" fill="#38BDF8">622</text>
       <text x="0" y="60" class="sans hud-sub">GitHub Repositories</text>
     </g>
 

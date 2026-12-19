@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Ya ben İstanbul'u alırım, ya İstanbul beni. - Fatih Sultan Mehmet”*
+> *“Dün zekiydim, dünyayı değiştirmek isterdim. Bugün bilgeyim, kendimi değiştiriyorum. - Mevlâna”*
 
-- **Operational Integrity**: Göklerdeki nizamı görmeyen, yerdeki kaosu yönetemez. - Ali Kuşçu
-- **Architectural Vision**: Coğrafya kaderdir. - İbn Haldun
-- **Logic & Reason**: İlim bir noktaydı, onu cahiller çoğalttı. - Hz. Ali
-- **Strategic Doctrine**: Ya olduğun gibi görün, ya göründüğün gibi ol. - Mevlâna
+- **System Strategy**: Matematik esasen sabır işidir. Belleyerek değil keşfederek anlamak gerekir. - Cahit Arf
+- **Operational Integrity**: Sistemler, insanın kısıtlı iradesini aşan bir nizamın meyvesidir. - İbn-i Sina
+- **Architectural Vision**: Bilgi, paylaşılmadığı sürece sadece bir yüktür. - İmam Gazâlî
+- **Logic & Reason**: Mantık sizi A'dan B'ye götürür, hayal gücü ise her yere. - Albert Einstein
 <!-- END_QUOTE -->
 
 <div align="center">

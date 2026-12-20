@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Dün zekiydim, dünyayı değiştirmek isterdim. Bugün bilgeyim, kendimi değiştiriyorum. - Mevlâna”*
+> *“Ülküsüz insan çamurdan farkı olmayan bir varlıktır. - Hüseyin Nihal Atsız”*
 
-- **System Strategy**: Matematik esasen sabır işidir. Belleyerek değil keşfederek anlamak gerekir. - Cahit Arf
-- **Operational Integrity**: Sistemler, insanın kısıtlı iradesini aşan bir nizamın meyvesidir. - İbn-i Sina
-- **Architectural Vision**: Bilgi, paylaşılmadığı sürece sadece bir yüktür. - İmam Gazâlî
-- **Logic & Reason**: Mantık sizi A'dan B'ye götürür, hayal gücü ise her yere. - Albert Einstein
+- **System Strategy**: İtaat etmesini bilmeyen, hükmetmesini de bilemez. - Aristoteles
+- **Operational Integrity**: Başarı, hazırlık ve fırsatın karşılaştığı yerdir. - Seneca
+- **Architectural Vision**: Bilim yapmak için zekâdan önce sabır lazımdır. - Aziz Sancar
+- **Logic & Reason**: Kahramanlar can verir yurdu yaşatmak için. - Hüseyin Nihal Atsız
 <!-- END_QUOTE -->
 
 <div align="center">

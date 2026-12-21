@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Ülküsüz insan çamurdan farkı olmayan bir varlıktır. - Hüseyin Nihal Atsız”*
+> *“Kaosun içinde fırsat yatar. - Sun Tzu”*
 
-- **System Strategy**: İtaat etmesini bilmeyen, hükmetmesini de bilemez. - Aristoteles
-- **Operational Integrity**: Başarı, hazırlık ve fırsatın karşılaştığı yerdir. - Seneca
-- **Architectural Vision**: Bilim yapmak için zekâdan önce sabır lazımdır. - Aziz Sancar
-- **Logic & Reason**: Kahramanlar can verir yurdu yaşatmak için. - Hüseyin Nihal Atsız
+- **System Strategy**: Hukuksuz devlet, elsiz ayaksız bedene benzer. - Molla Hüsrev
+- **Operational Integrity**: Daha iyi olmaya çalışmayan, iyi olarak da kalamaz. - Oliver Cromwell
+- **Architectural Vision**: En büyük zafer, hiç düşmemek değil, her düştüğünde ayağa kalkmaktır. - Konfüçyüs
+- **Logic & Reason**: Kendini yönet, dünyayı yönetecek gücü bulursun. - Platon
 <!-- END_QUOTE -->
 
 <div align="center">

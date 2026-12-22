@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Kaosun içinde fırsat yatar. - Sun Tzu”*
+> *“Zulüm, umranın harap oluşunun habercisidir. - İbn Haldun”*
 
-- **System Strategy**: Hukuksuz devlet, elsiz ayaksız bedene benzer. - Molla Hüsrev
-- **Operational Integrity**: Daha iyi olmaya çalışmayan, iyi olarak da kalamaz. - Oliver Cromwell
-- **Architectural Vision**: En büyük zafer, hiç düşmemek değil, her düştüğünde ayağa kalkmaktır. - Konfüçyüs
-- **Logic & Reason**: Kendini yönet, dünyayı yönetecek gücü bulursun. - Platon
+- **System Strategy**: En iyi yönetim, insanın kendi kendini yönetmesidir. - Aristoteles
+- **Operational Integrity**: Zoru henüz kolayken tasarla, büyüğü henüz küçükken yap. - Sun Tzu
+- **Architectural Vision**: Ölçülebilen her şeyi ölç, ölçülemeyenleri ise ölçülebilir yap. - Galileo Galilei
+- **Logic & Reason**: Gökyüzüne bakmayanların yeryüzünde göreceği bir şey yoktur. - Ali Kuşçu
 <!-- END_QUOTE -->
 
 <div align="center">

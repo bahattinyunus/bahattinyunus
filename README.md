@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Zulüm, umranın harap oluşunun habercisidir. - İbn Haldun”*
+> *“Bizim yolumuz dikenlidir, ayağını seven gelmesin. - Alparslan Türkeş”*
 
-- **System Strategy**: En iyi yönetim, insanın kendi kendini yönetmesidir. - Aristoteles
-- **Operational Integrity**: Zoru henüz kolayken tasarla, büyüğü henüz küçükken yap. - Sun Tzu
-- **Architectural Vision**: Ölçülebilen her şeyi ölç, ölçülemeyenleri ise ölçülebilir yap. - Galileo Galilei
-- **Logic & Reason**: Gökyüzüne bakmayanların yeryüzünde göreceği bir şey yoktur. - Ali Kuşçu
+- **System Strategy**: Gerçeği arayanlar, her zaman yanılmayı göze almalıdırlar. - Karl Popper
+- **Operational Integrity**: Mağluplar galipleri taklit ederler. - İbn Haldun
+- **Architectural Vision**: Geçmişler geleceğe, suyun suya benzemesinden daha çok benzer. - İbn Haldun
+- **Logic & Reason**: İlim kılıcın kesemediği düğümleri çözer. - Molla Gürani
 <!-- END_QUOTE -->
 
 <div align="center">

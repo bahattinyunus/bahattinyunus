@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Bizim yolumuz dikenlidir, ayağını seven gelmesin. - Alparslan Türkeş”*
+> *“Hayatınızı şekillendiren şey, düşüncelerinizin rengidir. - Marcus Aurelius”*
 
-- **System Strategy**: Gerçeği arayanlar, her zaman yanılmayı göze almalıdırlar. - Karl Popper
-- **Operational Integrity**: Mağluplar galipleri taklit ederler. - İbn Haldun
-- **Architectural Vision**: Geçmişler geleceğe, suyun suya benzemesinden daha çok benzer. - İbn Haldun
-- **Logic & Reason**: İlim kılıcın kesemediği düğümleri çözer. - Molla Gürani
+- **System Strategy**: Aslanı yenmek kolaydır, asıl kahraman nefsini yenendir. - Akşemsettin
+- **Operational Integrity**: İlim bir noktaydı, onu cahiller çoğalttı. - Hz. Ali
+- **Architectural Vision**: Çok çalışmak, dehanın yarısıdır. - Aziz Sancar
+- **Logic & Reason**: Geleceği tahmin etmenin en iyi yolu onu yaratmaktır. - Peter Drucker
 <!-- END_QUOTE -->
 
 <div align="center">

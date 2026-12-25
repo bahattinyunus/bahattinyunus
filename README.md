@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Hayatınızı şekillendiren şey, düşüncelerinizin rengidir. - Marcus Aurelius”*
+> *“Dünyanın nizamı adaletle, adaletin nizamı ise ilimle kaimdir. - Nizamülmülk”*
 
-- **System Strategy**: Aslanı yenmek kolaydır, asıl kahraman nefsini yenendir. - Akşemsettin
-- **Operational Integrity**: İlim bir noktaydı, onu cahiller çoğalttı. - Hz. Ali
-- **Architectural Vision**: Çok çalışmak, dehanın yarısıdır. - Aziz Sancar
-- **Logic & Reason**: Geleceği tahmin etmenin en iyi yolu onu yaratmaktır. - Peter Drucker
+- **System Strategy**: Zamanın nizamı, sabrın meyvesidir. - Şeyh Edebali
+- **Operational Integrity**: Devletler de tıpkı insanlar gibi doğar, büyür, yaşlanır ve ölürler. - İbn Haldun
+- **Architectural Vision**: Engelin kendisi, yolun kendisi olur. - Marcus Aurelius
+- **Logic & Reason**: Üretmeyen toplumlar, tüketmeye ve yok olmaya mahkumdur. - Mehmet Akif Ersoy
 <!-- END_QUOTE -->
 
 <div align="center">

@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Dünyanın nizamı adaletle, adaletin nizamı ise ilimle kaimdir. - Nizamülmülk”*
+> *“Sakin bir zihin, en güçlü kalkandır. - Marcus Aurelius”*
 
-- **System Strategy**: Zamanın nizamı, sabrın meyvesidir. - Şeyh Edebali
-- **Operational Integrity**: Devletler de tıpkı insanlar gibi doğar, büyür, yaşlanır ve ölürler. - İbn Haldun
-- **Architectural Vision**: Engelin kendisi, yolun kendisi olur. - Marcus Aurelius
-- **Logic & Reason**: Üretmeyen toplumlar, tüketmeye ve yok olmaya mahkumdur. - Mehmet Akif Ersoy
+- **System Strategy**: Devletin temeli adalettir. - Hz. Ömer
+- **Operational Integrity**: Mükemmellik ekleyecek bir şey kalmadığında değil, çıkaracak bir şey kalmadığında elde edilir. - Antoine de Saint-Exupéry
+- **Architectural Vision**: Büyük beyinler fikirleri, orta beyinler olayları, küçük beyinler ise kişileri tartışır. - Eleanor Roosevelt
+- **Logic & Reason**: İmkânın sınırını görmek için imkânsızı denemek lazım. - Fatih Sultan Mehmet
 <!-- END_QUOTE -->
 
 <div align="center">

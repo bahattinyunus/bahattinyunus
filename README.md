@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Sakin bir zihin, en güçlü kalkandır. - Marcus Aurelius”*
+> *“Bilim yapmak için zekâdan önce sabır lazımdır. - Aziz Sancar”*
 
-- **System Strategy**: Devletin temeli adalettir. - Hz. Ömer
-- **Operational Integrity**: Mükemmellik ekleyecek bir şey kalmadığında değil, çıkaracak bir şey kalmadığında elde edilir. - Antoine de Saint-Exupéry
-- **Architectural Vision**: Büyük beyinler fikirleri, orta beyinler olayları, küçük beyinler ise kişileri tartışır. - Eleanor Roosevelt
-- **Logic & Reason**: İmkânın sınırını görmek için imkânsızı denemek lazım. - Fatih Sultan Mehmet
+- **System Strategy**: Bir zincir, en zayıf halkası kadar güçlüdür. - Thomas Reid
+- **Operational Integrity**: Zamanın nizamı, sabrın meyvesidir. - Şeyh Edebali
+- **Architectural Vision**: İnsanları tanıyan yalnızlaşır. - Hz. Ali
+- **Logic & Reason**: Ülküsüz insan çamurdan farkı olmayan bir varlıktır. - Hüseyin Nihal Atsız
 <!-- END_QUOTE -->
 
 <div align="center">

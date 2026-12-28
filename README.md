@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Bilim yapmak için zekâdan önce sabır lazımdır. - Aziz Sancar”*
+> *“Öğrenmekten vazgeçen, yönetmekten de vazgeçmiş demektir. - Molla Gürani”*
 
-- **System Strategy**: Bir zincir, en zayıf halkası kadar güçlüdür. - Thomas Reid
-- **Operational Integrity**: Zamanın nizamı, sabrın meyvesidir. - Şeyh Edebali
-- **Architectural Vision**: İnsanları tanıyan yalnızlaşır. - Hz. Ali
-- **Logic & Reason**: Ülküsüz insan çamurdan farkı olmayan bir varlıktır. - Hüseyin Nihal Atsız
+- **System Strategy**: Zamanı geri getiremezsin ama onu en verimli şekilde yönetebilirsin. - Benjamin Franklin
+- **Operational Integrity**: Disiplin, hedeflerle başarı arasındaki köprüdür. - Jim Rohn
+- **Architectural Vision**: Mükemmellik ekleyecek bir şey kalmadığında değil, çıkaracak bir şey kalmadığında elde edilir. - Antoine de Saint-Exupéry
+- **Logic & Reason**: Kahramanlar can verir yurdu yaşatmak için. - Hüseyin Nihal Atsız
 <!-- END_QUOTE -->
 
 <div align="center">

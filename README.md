@@ -1574,3 +1574,10 @@ Every repository remains visible below, but the default view stays calm: each sp
   <sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · <a href="#top">↑ Back to Top</a></sub>
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>

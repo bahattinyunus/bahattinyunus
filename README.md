@@ -157,12 +157,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Öğrenmekten vazgeçen, yönetmekten de vazgeçmiş demektir. - Molla Gürani”*
+> *“Zayıf insanlar intikam alır, güçlü insanlar affeder, zeki insanlar umursamaz. - Albert Einstein”*
 
-- **System Strategy**: Zamanı geri getiremezsin ama onu en verimli şekilde yönetebilirsin. - Benjamin Franklin
-- **Operational Integrity**: Disiplin, hedeflerle başarı arasındaki köprüdür. - Jim Rohn
-- **Architectural Vision**: Mükemmellik ekleyecek bir şey kalmadığında değil, çıkaracak bir şey kalmadığında elde edilir. - Antoine de Saint-Exupéry
-- **Logic & Reason**: Kahramanlar can verir yurdu yaşatmak için. - Hüseyin Nihal Atsız
+- **System Strategy**: Güçlü olan haklı değil, haklı olan güçlü olmalıdır. - Şeyh Şamil
+- **Operational Integrity**: İlimsiz ibadet bedensiz ruh gibidir. - Ali Kuşçu
+- **Architectural Vision**: İlim kılıcın kesemediği düğümleri çözer. - Molla Gürani
+- **Logic & Reason**: Dün zekiydim, dünyayı değiştirmek isterdim. Bugün bilgeyim, kendimi değiştiriyorum. - Mevlâna
 <!-- END_QUOTE -->
 
 <div align="center">

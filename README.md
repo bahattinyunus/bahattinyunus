@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <a href="https://www.youtube.com/watch?v=kfEnygJcfxM" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.youtube.com/watch?v=EraIh0zZ2WQ" target="_blank" rel="noopener noreferrer">
     <img src="./assets/top-video-banner.png" width="100%" alt="Bahattin Yunus Çetin — Systems Architect & Deep-Tech Researcher" />
   </a>
 

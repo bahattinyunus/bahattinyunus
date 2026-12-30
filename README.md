@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Zayıf insanlar intikam alır, güçlü insanlar affeder, zeki insanlar umursamaz. - Albert Einstein”*
+> *“Nizamı korumak, onu kurmaktan daha zordur. - Bilge Kağan”*
 
-- **System Strategy**: Güçlü olan haklı değil, haklı olan güçlü olmalıdır. - Şeyh Şamil
-- **Operational Integrity**: İlimsiz ibadet bedensiz ruh gibidir. - Ali Kuşçu
-- **Architectural Vision**: İlim kılıcın kesemediği düğümleri çözer. - Molla Gürani
-- **Logic & Reason**: Dün zekiydim, dünyayı değiştirmek isterdim. Bugün bilgeyim, kendimi değiştiriyorum. - Mevlâna
+- **System Strategy**: Mantık sizi A'dan B'ye götürür, hayal gücü ise her yere. - Albert Einstein
+- **Operational Integrity**: Marifet, sadece bilmek değil, bildiğiyle amel etmektir. - Sinan Paşa
+- **Architectural Vision**: Padişahlık, adaletle kaimdir; zulümle payidar olmaz. - II. Murat
+- **Logic & Reason**: Yeryüzünün öğretmeni olabilmek için gökyüzünün öğrencisi olmak lazımdır. - Aliya İzzetbegoviç
 <!-- END_QUOTE -->
 
 <div align="center">

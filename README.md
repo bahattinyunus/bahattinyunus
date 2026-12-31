@@ -154,12 +154,12 @@ Reference system specifications maintained directly in this repository:
 <!-- START_QUOTE -->
 ## ⚖️ Architectural Logic & Visionary Principles
 
-> *“Nizamı korumak, onu kurmaktan daha zordur. - Bilge Kağan”*
+> *“Kaosun içinde fırsat yatar. - Sun Tzu”*
 
-- **System Strategy**: Mantık sizi A'dan B'ye götürür, hayal gücü ise her yere. - Albert Einstein
-- **Operational Integrity**: Marifet, sadece bilmek değil, bildiğiyle amel etmektir. - Sinan Paşa
-- **Architectural Vision**: Padişahlık, adaletle kaimdir; zulümle payidar olmaz. - II. Murat
-- **Logic & Reason**: Yeryüzünün öğretmeni olabilmek için gökyüzünün öğrencisi olmak lazımdır. - Aliya İzzetbegoviç
+- **System Strategy**: En büyük zafer, savaşmadan kazanılan zaferdir. - Sun Tzu
+- **Operational Integrity**: Her şey vaktini bekler; ne gül vaktinden erken açar, ne güneş vaktinden erken doğar. - Mevlâna
+- **Architectural Vision**: Gerçeği arayanlar, her zaman yanılmayı göze almalıdırlar. - Karl Popper
+- **Logic & Reason**: Yalnızca bilmek yetmez, uygulamak da gerekir; istemek yetmez, yapmak da gerekir. - Johann Wolfgang von Goethe
 <!-- END_QUOTE -->
 
 <div align="center">
